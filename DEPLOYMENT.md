@@ -107,6 +107,7 @@ Kiro CLI 支持标准代理环境变量：
 ```bash
 export HTTP_PROXY=http://user1:pass123@代理服务器IP:8080
 export HTTPS_PROXY=http://user1:pass123@代理服务器IP:8080
+export NO_PROXY="localhost,127.0.0.1"
 kiro-cli chat
 ```
 

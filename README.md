@@ -109,6 +109,7 @@ docker compose up -d
 ```bash
 export HTTP_PROXY=http://user1:pass123@<EIP>:8080
 export HTTPS_PROXY=http://user1:pass123@<EIP>:8080
+export NO_PROXY="localhost,127.0.0.1"
 ```
 
 > ⚠️ Kiro 登录时浏览器流量不走代理，确保浏览器能直接访问 `app.kiro.dev`。

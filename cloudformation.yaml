@@ -245,3 +245,4 @@ Outputs:
     Value: !Sub |
       export HTTP_PROXY=http://${ProxyUser}:${ProxyPass}@${EIP}:8080
       export HTTPS_PROXY=http://${ProxyUser}:${ProxyPass}@${EIP}:8080
+      export NO_PROXY="localhost,127.0.0.1"
